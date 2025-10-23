@@ -43,7 +43,7 @@ unsafe public partial class Renderer
             Format              = Config.Video.Swap10Bit ? Format.R10G10B10A2_UNorm : BGRA_OR_RGBA,
             Width               = (uint)width,
             Height              = (uint)height,
-            AlphaMode           = AlphaMode.Premultiplied,  // TBR
+            AlphaMode           = AlphaMode.Ignore,  // TBR
             SwapEffect          = SwapEffect.FlipDiscard,   
             Scaling             = Scaling.Stretch,          // DComp can't validate widhth/height?*
             BufferCount         = Math.Max(Config.Video.SwapBuffers, 2),
